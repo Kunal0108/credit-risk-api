@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+scikit-learn
+joblib
+xgboost
+shap
+
+git remote set-url origin https://github.com/Kunal0108/credit-risk-api.git
